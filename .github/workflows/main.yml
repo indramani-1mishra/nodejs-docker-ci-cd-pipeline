@@ -62,12 +62,11 @@ jobs:
         script: |
           cd ~/nodejs-docker-ci-cd-pipeline
 
-            echo "Deploying image: $IMAGE_TAG"
+          export IMAGE_TAG=$IMAGE_TAG
 
-            docker compose pull
+          echo "Deploying image: $IMAGE_TAG"
 
-            docker compose up -d
-
-            docker image prune -f
-
+          docker compose pull
+          docker compose up -d
+          docker compose ps
 
