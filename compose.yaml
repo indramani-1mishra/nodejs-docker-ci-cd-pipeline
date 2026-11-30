@@ -1,7 +1,7 @@
 
 services:
   node-app:
-    image: indrama/understandoppsints-node-app:${IMAGE_TAG:-latest}
+    image: indrama/understandoppsints-node-app:${IMAGE_TAG}
     container_name: node-app
     restart: unless-stopped
     init: true
