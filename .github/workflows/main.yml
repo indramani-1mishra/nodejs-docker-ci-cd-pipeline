@@ -21,13 +21,7 @@ jobs:
         run: npm ci
 
 
-  build:
-    runs-on: ubuntu-latest
-    needs: [install]
-    steps:
-      - name: Build project
-        run: npm run build
-  
+ 
   pushImage:
       runs-on: ubuntu-latest
     
