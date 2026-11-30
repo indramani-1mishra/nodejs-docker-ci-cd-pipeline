@@ -62,8 +62,9 @@ jobs:
           IMAGE_TAG: ${{ github.sha }}
        with:
         host: ${{ secrets.EC2_HOST }}
-        username: ${{ secrets.EC2_USER }}
+        username: ${{ secrets.EC2_USERNAME }}
         key: ${{ secrets.EC2_SSH_KEY }}
+        port: 22
         envs: IMAGE_TAG
         script: |
           cd ~/nodejs-docker-ci-cd-pipeline
